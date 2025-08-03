@@ -1,0 +1,1 @@
+# Automated-Email-Sender-using-Python-SMTP-and-Excel-Integration
